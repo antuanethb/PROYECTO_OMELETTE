@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:hsl(30, 54%, 90%);
+    font-family: "Outfit", sans-serif;
+}
+.container{
+    max-width: 600px;
+    background-color: hsl(0, 0%, 100%);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+    
+.container img{
+    border-radius: 5%;
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+p{
+    color: hsl(0, 0%, 54%);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.preparation{
+    background-color: hsl(330, 100%, 98%);
+    padding: 18px; 
+    border-radius: 7px;
+    margin-bottom: 20px;
+
+}
+.preparation li{
+    margin-bottom: 5px;
+    margin-left: 25px;
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+}
+
+h3{
+     color: hsl(332, 51%, 32%);
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+h1{
+    color: hsl(24, 5%, 18%);
+    font-family: "Young Serif", serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+    
+.subtitu {
+    color: hsl(14, 45%, 36%);
+    font-family: "Young Serif", serif;
+    font-size: 22px;
+    font-weight: 200;
+    margin-bottom: 25px;
+}
+
+.Ingredients li{
+    margin-bottom: 3px;
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px;
+
+}
+.Instructions ol instruc{
+    color: hsl(14, 45%, 36%);
+}
+.Instructions li{
+
+    margin-bottom: 3px;
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px;
+}
+ 
+.nutrition li{
+     margin-bottom: 3px;
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px;
+}
+
+hr{
+    color: hsla(0, 0%, 97%, 0.267);
+    margin: 20px auto;
+   
+}
+
+.tabla{
+    list-style: none;
+    display: inline-block;
+}
+.tap1{
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px; 
+}
+.tap2{
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px;  
+}
+
+.tap3{
+   color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px; 
+}
+
+.tap4{
+    color: hsl(30, 10%, 34%);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px;
+    margin-left: 20px; 
+}
+/* ................................. */
+.tap1 b{
+    color: hsl(14, 45%, 36%);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px;
+    margin-left: 125px; 
+    
+}
+.tap2 b{
+    color: hsl(14, 45%, 36%);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px;
+   margin-left: 140px; 
+    
+}
+
+.tap3 b{
+
+   color: hsl(14, 45%, 36%);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px;
+    margin-left: 130px; 
+    
+}
+
+.tap4 b{
+    
+    color: hsl(14, 45%, 36%);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px;
+    margin-left: 150px; 
+    
+}
